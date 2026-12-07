@@ -1,5 +1,5 @@
 {% set name = "cuda-gdb" %}
-{% set version = "13.5.25" %}
+{% set version = "13.5.76" %}
 {% set cuda_version = "13.5" %}
 {% set platform = "linux-x86_64" %}  # [linux64]
 {% set platform = "linux-ppc64le" %}  # [ppc64le]
@@ -10,8 +10,8 @@
 {% set target_name = "x64" %}  # [win]
 {% set extension = "tar.xz" %}  # [not win]
 {% set extension = "zip" %}  # [win]
-{% set sha256 = "65d86e2c81dd4d2afcdeef6c839d433aa23f48a4431ccaf5700928853b51855e" %}  # [linux64]
-{% set sha256 = "aeeb8027b9b7cff86964cfec300ca838c5313025a59b967efc3e9d390c4364f6" %}  # [aarch64]
+{% set sha256 = "e5b29fa43ae47ff5b13f23b8924fca450d5848257d778517e286e0c7ffb3bd21" %}  # [linux64]
+{% set sha256 = "3e71ff72e3fa9049201afd1d2e5a7ca8fda164bec521e85f7b219ac0f8f4ddc4" %}  # [aarch64]
 
 package:
   name: {{ name|lower }}-split
